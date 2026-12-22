@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Run app.py') {
             steps {
-                bat 'python app.py'
+                bat 'C:/Users/User/AppData/Local/Python/bin/python.exe app.py'
             }
         }
 
